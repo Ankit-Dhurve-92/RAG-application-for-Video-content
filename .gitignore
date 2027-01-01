@@ -1,0 +1,17 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.vscode.zip
+chroma_db/
+vectorstore/
+utils/downloades/
+downloads/
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.zip
+code_dump.txt
